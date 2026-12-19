@@ -4,7 +4,7 @@ from logging.config import fileConfig
 from alembic import context
 from sqlalchemy.engine import Connection
 
-from app.db import Base, engine
+from app.infra.db import Base, engine
 from app.settings import settings
 
 config = context.config
